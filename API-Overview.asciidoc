@@ -1,6 +1,5 @@
 ## Endpoint Reciever Profile
-
-/reciever:
+ /reciever:
     get:
       description: Information about existing recievers from the GPP-Database
       parameters:
@@ -67,7 +66,7 @@
                 $ref: '#/components/schemas/Reciever'
 
 ## Components
-components:
+ /components:
     schemas:
       Recievers:
         description: Array of reciever s information
