@@ -1,7 +1,7 @@
 ## Endpoint Reciever Profile
  /reciever:
     get:
-      description: Information about existing recievers from the GPP-Database
+      description: Information about existing recievers from the GPP-Database. 
       parameters:
         - name: bodyLimit
           in: query
